@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="noise"></div>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+    <span class="icon-sun">&#9788;</span>
+    <span class="icon-moon">&#9790;</span>
+  </button>
+
+  <main class="glass glass-strong">
+    <div class="glass-shine"></div>
+    <div class="glass-inner">
+      <h1>Todo App</h1>
+
+      <form class="todo-form" id="todoForm">
+        <div class="input-wrap">
+          <input type="text" id="todoInput" placeholder="Nueva tarea..." autofocus>
+        </div>
+        <button type="submit">Agregar</button>
+      </form>
+
+      <div class="search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Buscar tareas..." autocomplete="off">
+      </div>
+
+      <ul class="todo-list" id="todoList">
+        <li class="empty-msg">No hay tareas. &iexcl;Agrega una!</li>
+      </ul>
+    </div>
+  </main>
+
+  <template id="todoTemplate">
+    <li class="todo-item">
+      <button class="todo-toggle" data-toggle></button>
+      <div class="todo-text-wrap">
+        <span class="todo-text" data-text></span>
+      </div>
+      <button class="todo-delete" data-delete>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
